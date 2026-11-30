@@ -1,0 +1,13 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import "./optimile/styles/default_theme.css";
+@import "./optimile/styles/globals.css";
+
+@custom-variant dark (&:is(.dark *));
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
